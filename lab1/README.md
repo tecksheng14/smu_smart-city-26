@@ -32,11 +32,11 @@ By the end of this lab, you will be able to:
    - Navigate to **Catalog** > **AI / Machine Learning**
    - Select **"watsonx Orchestrate"**
    - Choose your plan:
-     - **Lite/Trial**: Free tier for learning (recommended for workshop)
-     - **Standard**: Paid tier with more features
+     - **Trial**: Free tier for learning
    - Select region (choose closest to your location)
    - Click **"Create"**
    - Wait for provisioning (usually 2-5 minutes)
+   <img src="imgs/signup-trial.png">
 
    3. **Launch watsonx Orchestrate**
    - Once provisioned, click **"Launch watsonx Orchestrate"**

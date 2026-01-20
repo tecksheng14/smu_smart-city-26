@@ -26,12 +26,6 @@ By completing this workshop, you will:
 
 ## 🚀 Getting Started
 
-### Prerequisites
-
-Before starting the workshop, ensure you have:
-
-- ✅ IBM watsonx Orchestrate trial account
-
 ### Quick Start
 
 1. **Start Lab 1**
